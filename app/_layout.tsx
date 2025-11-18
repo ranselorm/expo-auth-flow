@@ -1,6 +1,6 @@
 import { Stack } from "expo-router";
 
-const isLoggedIn = false;
+const isLoggedIn = true;
 
 export default function RootLayout() {
   return (
@@ -10,7 +10,7 @@ export default function RootLayout() {
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
           <Stack.Screen
             name="modal"
-            options={{ presentation: "modal", headerShown: false }}
+            options={{ presentation: "modal", headerShown: true }}
           />
           <Stack.Screen name="properties" options={{ headerShown: false }} />
         </Stack.Protected>
